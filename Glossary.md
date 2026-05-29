@@ -38,4 +38,20 @@
 
 **Blast Radius** — How much breaks if a given change is wrong. Paired with Context Entropy to keep low‑prep / high‑stakes changes from slipping past review.
 
-**Reality Check** — The wiki's convention for an honest callout naming the limits of a bold claim. The framework's credibility mechanism.
+**Reality Check** — The wiki's convention for an honest callout naming the limits of a bold claim. The framework's credibility mechanism. See [P7](First-Principles).
+
+**Adversarial Independence** — The discipline that the context which *wrote* the code must never be the sole context that *judges* it. The [Guardian](Module-3-The-Digital-Org-Chart) runs in a fresh context and is tasked to refute. The structural form of [P3](First-Principles); see [The Verification Doctrine](The-Verification-Doctrine).
+
+**Grey-Box Verification** — Verification with *partial* internal knowledge: the Guardian sees the spec and the interfaces (the intended contract) but judges from a fresh context, designing adversarial cases rather than confirming the author's mental model. Between black-box (no knowledge) and white-box (full knowledge).
+
+**Spec-Drift** — Divergence between the spec and the code it is supposed to govern. **Spec-drift time** — how long that divergence persists before reconciliation — is the framework's leading decay indicator (the "canary"). See [KPIs & Metrics](KPIs-and-Metrics).
+
+**Blast-Radius Gate** — A human approval required before an *irreversible* action (auth, payments, data deletion, schema drops, external sends) is applied. The operational form of [P5](First-Principles); see [Risks, Security & Governance](Risks-Security-and-Governance).
+
+**Context Engineering** — The practice of establishing exactly the right context (spec + bounded slice + rules, and nothing more) before generation. Paying down [Context Entropy](Module-5-Project-Navigation-and-Metrics) is context engineering; it is the real labor when syntax is free.
+
+**Evaluative Depth** — Enough competence in a domain to *judge and refute* generated output, as distinct from *generative depth* (enough to build it from scratch). The floor an [operator must clear](Operator-Competency-Model) in every domain a slice touches.
+
+**Augmented Coding** — Kent Beck's term for keeping traditional engineering values (caring about code, tests, complexity) while using AI as a power tool. SAE sits squarely in this tradition; contrast with "vibe coding." See [Where SAE Sits](Where-SAE-Sits).
+
+**Maturity Level (L1–L5)** — A position on the [Maturity Model](The-Maturity-Model) ladder, from L1 (ad-hoc AI coding) to L5 (self-healing / sovereign), each defined by observable behaviour and the metric that proves it.

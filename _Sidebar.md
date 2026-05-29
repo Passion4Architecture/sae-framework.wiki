@@ -3,6 +3,7 @@
 * [Framework at a Glance](Framework-at-a-Glance)
 
 ### 📜 The Canon
+* [The SAE Guide](The-SAE-Guide)
 * [The SAE Manifesto](The-SAE-Manifesto)
 * [First Principles](First-Principles)
 
@@ -32,10 +33,13 @@
 * [The Maturity Model](The-Maturity-Model)
 * [The Anti-Pattern Catalog](Anti-Pattern-Catalog)
 * [Risks, Security & Governance](Risks-Security-and-Governance)
+* [Governance, Versioning & Stewardship](Governance-Versioning-and-Stewardship)
 
 ### 🧰 The Toolkit
 * [Getting Started](Getting-Started)
+* [The SAE Test](The-SAE-Test)
 * [The Adoption Roadmap](The-Adoption-Roadmap)
+* [Quick-Reference Card](Quick-Reference-Card)
 * [Agent Setup & Configuration](Agent-Setup-and-Configuration)
 * [SDD Spec Template](SDD-Spec-Template)
 * [Glossary](Glossary)
