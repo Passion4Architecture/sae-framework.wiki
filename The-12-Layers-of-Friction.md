@@ -4,6 +4,10 @@
 
 This page documents the **enemy** of AI‑era software velocity: the human‑to‑human communication overhead required to move a single idea from intent to production in a legacy organization.
 
+![The 12 Layers of Bureaucratic Alignment drawn as a maze, with a table mapping each layer to its friction source](12-layers-of-friction.png)
+
+*The legacy friction layer as a maze — each of the 12 steps is a weeks‑to‑months human‑to‑human hand‑off, and its friction source. Original sketch.*
+
 ---
 
 ## The math behind the friction
