@@ -47,4 +47,4 @@ Rate a candidate tool 0–2 on each axis. **8+ = SAE‑grade.**
 
 ▶ **Putting it into practice:** the [Approved Zero‑Ops Tooling List](Approved-Zero-Ops-Tooling-List) (scored picks) · lock‑in and cost trade‑offs in [Risks, Security & Governance](Risks-Security-and-Governance).
 
-**Next:** [Module 5: Project Navigation & Metrics →](Module-5:-Project-Navigation-&-Metrics)
+**Next:** [Module 5: Project Navigation & Metrics →](Module-5-Project-Navigation-and-Metrics)

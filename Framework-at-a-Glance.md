@@ -18,11 +18,11 @@ One operator with deep domain insight and sharp architectural vision, orchestrat
 |---|---|---|
 | **Bottleneck** | Engineering hours / syntax | **Human clarity** |
 | **Scaling** | Add headcount → O(N²) coordination | Collapse to N=1 → O(1) |
-| **Unit of work** | Story points | [Context Entropy](Module-5:-Project-Navigation-&-Metrics) |
+| **Unit of work** | Story points | [Context Entropy](Module-5-Project-Navigation-and-Metrics) |
 | **Source of truth** | The code | The [spec](SDD-Spec-Template) |
 | **Speed** | Months | Days |
 
-→ [The 12 Layers of Friction](The-12-Layers-of-Friction) · [Module 1](Module-1:-The-Sovereign-Paradigm-Shifts)
+→ [The 12 Layers of Friction](The-12-Layers-of-Friction) · [Module 1](Module-1-The-Sovereign-Paradigm-Shifts)
 
 ---
 
@@ -47,7 +47,7 @@ Every change re‑enters at **Spec** — never the code. → [The End‑to‑End
 | **Engineer** | Repo‑aware code generation from the spec |
 | **Guardian** | Adversarial QA — breaks what the Engineer builds, in a fresh context |
 
-→ [Module 3](Module-3:-The-Digital-Org-Chart) · prompts in [Agent Setup](Agent-Setup-and-Configuration)
+→ [Module 3](Module-3-The-Digital-Org-Chart) · prompts in [Agent Setup](Agent-Setup-and-Configuration)
 
 ---
 
@@ -58,7 +58,7 @@ Every change re‑enters at **Spec** — never the code. → [The End‑to‑End
 3. **Spec‑Driven Development** — the Markdown spec is the source of truth
 4. **High‑Context Modular Design** — small, isolated, AI‑readable bounded contexts
 
-→ [Module 2](Module-2:-Core-Pillars-of-SAE-Architecture)
+→ [Module 2](Module-2-Core-Pillars-of-SAE-Architecture)
 
 ---
 
@@ -70,14 +70,14 @@ Every change re‑enters at **Spec** — never the code. → [The End‑to‑End
 | **5–8** | Medium | Audit/update the spec first | < 1 hour |
 | **13** | High | Redefine boundaries before touching anything | An afternoon |
 
-→ [Module 5](Module-5:-Project-Navigation-&-Metrics)
+→ [Module 5](Module-5-Project-Navigation-and-Metrics)
 
 ---
 
 ## The Zero‑Ops stack
 
 `Cursor + Claude Code` · `Next.js + v0 + Shadcn` · `Supabase / Neon` · `Vercel / Cloudflare`
-*If a tool needs a dedicated admin, it's banned.* → [Module 4](Module-4:-The-Lean-SAE-Tech-Stack) · [Tooling List](Approved-Zero-Ops-Tooling-List)
+*If a tool needs a dedicated admin, it's banned.* → [Module 4](Module-4-The-Lean-SAE-Tech-Stack) · [Tooling List](Approved-Zero-Ops-Tooling-List)
 
 ---
 

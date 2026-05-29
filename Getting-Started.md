@@ -2,7 +2,7 @@
 
 > A ~30‑minute walkthrough to feel the SAE loop end‑to‑end. Builds one feature — schema → API → UI — in a single cycle.
 
-This assumes you've read [Module 2](Module-2:-Core-Pillars-of-SAE-Architecture). We'll build a trivial **"Notes"** slice to internalize the rhythm, not to ship a product.
+This assumes you've read [Module 2](Module-2-Core-Pillars-of-SAE-Architecture). We'll build a trivial **"Notes"** slice to internalize the rhythm, not to ship a product.
 
 ---
 
@@ -86,7 +86,7 @@ Review the output for **structural drift** — does the API shape match the UI's
 
 ## 4. Unleash the Guardian (5 min)
 
-Open a **fresh context** (this matters — see [Module 3](Module-3:-The-Digital-Org-Chart)) and task it adversarially:
+Open a **fresh context** (this matters — see [Module 3](Module-3-The-Digital-Org-Chart)) and task it adversarially:
 
 > *"You are QA. Try to break the Notes slice. Write integration tests for every edge case in `specs/notes.md`, plus hostile inputs the spec didn't mention (XSS in body, 10k‑char title, duplicate rapid submits). Report what fails."*
 
@@ -106,9 +106,9 @@ git push        # Vercel deploys on push — Zero-Ops in action
 
 | Step | Pillar |
 |---|---|
-| Spec before code | [Spec‑Driven Development](Module-2:-Core-Pillars-of-SAE-Architecture) |
-| schema + API + UI in one go | [Single‑shot vertical slice](Module-2:-Core-Pillars-of-SAE-Architecture) |
-| Fresh‑context adversarial QA | [The Guardian](Module-3:-The-Digital-Org-Chart) |
-| Push‑to‑deploy | [Zero‑Ops stack](Module-4:-The-Lean-SAE-Tech-Stack) |
+| Spec before code | [Spec‑Driven Development](Module-2-Core-Pillars-of-SAE-Architecture) |
+| schema + API + UI in one go | [Single‑shot vertical slice](Module-2-Core-Pillars-of-SAE-Architecture) |
+| Fresh‑context adversarial QA | [The Guardian](Module-3-The-Digital-Org-Chart) |
+| Push‑to‑deploy | [Zero‑Ops stack](Module-4-The-Lean-SAE-Tech-Stack) |
 
 > **Reality check.** A toy "Notes" app collapses the layers cleanly because it has no real auth, money, or compliance surface. Your first *production* slice will surface the hard parts — that's expected and good. Treat the friction you hit as data, and write it up in [Solo Production Case Studies](Solo-Production-Case-Studies).

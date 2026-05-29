@@ -65,7 +65,7 @@ Organized by area. Each is a **Do / Don't** pair so the boundary is unambiguous.
 
 | ✅ Do | ❌ Don't |
 |---|---|
-| Score tools against the [Zero‑Ops rubric](Module-4:-The-Lean-SAE-Tech-Stack) | Adopt a tool that needs a dedicated admin |
+| Score tools against the [Zero‑Ops rubric](Module-4-The-Lean-SAE-Tech-Stack) | Adopt a tool that needs a dedicated admin |
 | Favour standard exit formats (plain Postgres, portable components) | Accept deep lock‑in for convenience |
 | Match the model tier to task entropy | Burn frontier‑model tokens on trivial edits |
 

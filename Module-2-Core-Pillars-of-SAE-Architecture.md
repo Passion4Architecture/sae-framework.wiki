@@ -2,7 +2,7 @@
 
 > **Status: Complete** · The three structural pillars that make solo, AI‑native delivery actually work.
 
-If [Module 1](Module-1:-The-Sovereign-Paradigm-Shifts) is the *why*, this is the *how you structure the work*. Three pillars: the vertical slice, AI‑readable code hygiene, and spec‑driven development.
+If [Module 1](Module-1-The-Sovereign-Paradigm-Shifts) is the *why*, this is the *how you structure the work*. Three pillars: the vertical slice, AI‑readable code hygiene, and spec‑driven development.
 
 ---
 
@@ -19,7 +19,7 @@ Database schema  →  API endpoint  →  State / data hooks  →  UI view layer
 
 Because the model holds the whole stack context concurrently, the backend data models and the frontend components stay aligned by construction.
 
-> **Reality check.** Single‑shot generation gives you *structural* alignment (the types line up, the API shape matches the UI). It does **not** give you *behavioural* correctness for free. Race conditions, auth edge cases, data‑integrity rules, and integration with external systems still need explicit tests. Do not read "bypass integration testing" as "skip verification" — read it as "the boundary that integration testing used to police now lives inside one slice, so you test the slice's behaviour instead of the seams between teams." The [Guardian](Module-3:-The-Digital-Org-Chart) exists precisely because single‑shot is not the same as correct.
+> **Reality check.** Single‑shot generation gives you *structural* alignment (the types line up, the API shape matches the UI). It does **not** give you *behavioural* correctness for free. Race conditions, auth edge cases, data‑integrity rules, and integration with external systems still need explicit tests. Do not read "bypass integration testing" as "skip verification" — read it as "the boundary that integration testing used to police now lives inside one slice, so you test the slice's behaviour instead of the seams between teams." The [Guardian](Module-3-The-Digital-Org-Chart) exists precisely because single‑shot is not the same as correct.
 
 ---
 
@@ -80,4 +80,4 @@ In the SAE framework, writing code by hand is treated as an architectural failur
 
 ▶ **Putting it into practice:** [Operator Techniques](Operator-Techniques) (vertical slicing, spec‑first debugging) · [Best Practices](Best-Practices) (spec & context discipline) · [SDD Spec Template](SDD-Spec-Template) · [Agent Setup & Configuration](Agent-Setup-and-Configuration).
 
-**Next:** [Module 3: The Digital Org Chart →](Module-3:-The-Digital-Org-Chart)
+**Next:** [Module 3: The Digital Org Chart →](Module-3-The-Digital-Org-Chart)

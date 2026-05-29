@@ -4,9 +4,9 @@
 
 ---
 
-**Sovereign Architect‑Engineer (SAE)** — A single operator who designs, builds, tests, and ships full‑lifecycle software by orchestrating AI agents instead of coordinating a team. The apex role of the [Digital Org Chart](Module-3:-The-Digital-Org-Chart).
+**Sovereign Architect‑Engineer (SAE)** — A single operator who designs, builds, tests, and ships full‑lifecycle software by orchestrating AI agents instead of coordinating a team. The apex role of the [Digital Org Chart](Module-3-The-Digital-Org-Chart).
 
-**Conductor** — The human in the SAE loop. Owns architecture, edge‑case verification, structural‑drift review, and final decisions. See [Module 3](Module-3:-The-Digital-Org-Chart).
+**Conductor** — The human in the SAE loop. Owns architecture, edge‑case verification, structural‑drift review, and final decisions. See [Module 3](Module-3-The-Digital-Org-Chart).
 
 **Visualizer** — The generative‑UI persona. Turns product intent into semantic component code.
 
@@ -18,7 +18,7 @@
 
 **Brooks's Law** — The principle that communication channels grow as $C = \tfrac{N(N-1)}{2}$, making coordination cost scale $O(N^2)$ with headcount. The mathematical root of the friction layer.
 
-**Single‑Shot Vertical Slice** — Building a feature end‑to‑end (schema → API → state → UI) in one unified generation cycle, so layers stay aligned by construction. See [Module 2](Module-2:-Core-Pillars-of-SAE-Architecture).
+**Single‑Shot Vertical Slice** — Building a feature end‑to‑end (schema → API → state → UI) in one unified generation cycle, so layers stay aligned by construction. See [Module 2](Module-2-Core-Pillars-of-SAE-Architecture).
 
 **Bounded Context** — A fully self‑contained feature/domain that an agent can understand and modify without parsing unrelated parts of the system. Borrowed from Domain‑Driven Design; central to AI hygiene.
 
@@ -28,11 +28,11 @@
 
 **The Abstract Manifest** — The pristine Markdown spec the operator authors as the system mandate; the input the Engineer generates from.
 
-**Zero‑Ops** — A tooling principle: if a technology needs a dedicated specialist to deploy, scale, or tune, it's banned. Provisioning and scaling are the platform's job. See [Module 4](Module-4:-The-Lean-SAE-Tech-Stack).
+**Zero‑Ops** — A tooling principle: if a technology needs a dedicated specialist to deploy, scale, or tune, it's banned. Provisioning and scaling are the platform's job. See [Module 4](Module-4-The-Lean-SAE-Tech-Stack).
 
-**Context Entropy Rating (1–13)** — A Fibonacci‑flavoured measure of how much context *preparation* a task needs before generation. Replaces story points. See [Module 5](Module-5:-Project-Navigation-&-Metrics).
+**Context Entropy Rating (1–13)** — A Fibonacci‑flavoured measure of how much context *preparation* a task needs before generation. Replaces story points. See [Module 5](Module-5-Project-Navigation-and-Metrics).
 
-**Self‑Healing Circle** — The automated loop where production telemetry feeds an agent that drafts a spec amendment, which the Conductor approves in one click. See [Module 5](Module-5:-Project-Navigation-&-Metrics).
+**Self‑Healing Circle** — The automated loop where production telemetry feeds an agent that drafts a spec amendment, which the Conductor approves in one click. See [Module 5](Module-5-Project-Navigation-and-Metrics).
 
 **Structural Drift** — Subtle divergence between layers (or between code and spec) that creeps in over time; a primary thing the Conductor reviews for.
 

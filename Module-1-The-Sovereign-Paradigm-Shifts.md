@@ -45,10 +45,10 @@ In the AI era, code generation has a **marginal cost approaching zero**. The bot
 
 The defining leverage point is no longer semantic memorization or algorithmic puzzle‑solving. It is **structural systems thinking, precise bounded‑context definition, and clear specification**. An individual with deep domain insight and sharp architectural vision can now out‑build large, expensive engineering departments.
 
-> **Key takeaway.** If clarity is the bottleneck, then the highest‑leverage activity is no longer writing code — it is writing the **spec**. That is the subject of [Module 2](Module-2:-Core-Pillars-of-SAE-Architecture).
+> **Key takeaway.** If clarity is the bottleneck, then the highest‑leverage activity is no longer writing code — it is writing the **spec**. That is the subject of [Module 2](Module-2-Core-Pillars-of-SAE-Architecture).
 
 ---
 
 ▶ **Putting it into practice:** see the paradigm become a repeatable loop in [The End‑to‑End Lifecycle](The-End-to-End-Lifecycle).
 
-**Next:** [Module 2: Core Pillars of SAE Architecture →](Module-2:-Core-Pillars-of-SAE-Architecture)
+**Next:** [Module 2: Core Pillars of SAE Architecture →](Module-2-Core-Pillars-of-SAE-Architecture)

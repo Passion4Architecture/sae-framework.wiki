@@ -2,7 +2,7 @@
 
 > **Status: Living document** · `[Contributions Welcome ✍️]` — submit tools you ship with.
 
-Tools that meet the [Zero‑Ops principle](Module-4:-The-Lean-SAE-Tech-Stack): a single operator can adopt, ship, and stay in production without becoming the tool's part‑time administrator. Each entry is scored 0–2 on the five‑axis rubric (Provisioning · Scaling · Ops burden · AI‑friendliness · Exit cost). **8+ = SAE‑grade.**
+Tools that meet the [Zero‑Ops principle](Module-4-The-Lean-SAE-Tech-Stack): a single operator can adopt, ship, and stay in production without becoming the tool's part‑time administrator. Each entry is scored 0–2 on the five‑axis rubric (Provisioning · Scaling · Ops burden · AI‑friendliness · Exit cost). **8+ = SAE‑grade.**
 
 ---
 

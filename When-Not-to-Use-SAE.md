@@ -27,16 +27,16 @@
 ## FAQ
 
 **Q: Does "collapse the 12 layers" mean skip QA, security, and review?**
-No. It means absorb their *function* into the operator + Guardian loop and remove the *handoff latency*. The concern stays; the queue disappears. The [Guardian](Module-3:-The-Digital-Org-Chart) and your own review are non‑negotiable.
+No. It means absorb their *function* into the operator + Guardian loop and remove the *handoff latency*. The concern stays; the queue disappears. The [Guardian](Module-3-The-Digital-Org-Chart) and your own review are non‑negotiable.
 
 **Q: Is "bypass integration testing entirely" literal?**
-No — it's shorthand. Single‑shot vertical slicing removes the *cross‑team integration seam* that integration testing used to police. You still test the **slice's behaviour**, especially edge cases, concurrency, auth, and external failures. See the Reality Check in [Module 2](Module-2:-Core-Pillars-of-SAE-Architecture).
+No — it's shorthand. Single‑shot vertical slicing removes the *cross‑team integration seam* that integration testing used to police. You still test the **slice's behaviour**, especially edge cases, concurrency, auth, and external failures. See the Reality Check in [Module 2](Module-2-Core-Pillars-of-SAE-Architecture).
 
 **Q: Doesn't N=1 just create a hero/bus‑factor risk?**
 Yes, and that's the framework's main structural cost. The mitigation is **Spec‑Driven Development**: if the `specs/` folder is authoritative and current, the project is legible to anyone who reads it — the spec is the succession plan.
 
 **Q: Is vendor lock‑in a problem with the Zero‑Ops stack?**
-It's a real trade‑off. Favour tools with **standard exit formats** (plain Postgres, portable components) so Zero‑Ops doesn't become zero‑leverage. See [Module 4](Module-4:-The-Lean-SAE-Tech-Stack).
+It's a real trade‑off. Favour tools with **standard exit formats** (plain Postgres, portable components) so Zero‑Ops doesn't become zero‑leverage. See [Module 4](Module-4-The-Lean-SAE-Tech-Stack).
 
 **Q: Can a team adopt SAE without firing everyone?**
 Absolutely — and most should start there. Adopt the *practices* (SDD, vertical slices, AI hygiene, Zero‑Ops, adversarial QA) without literally collapsing to one person. The practices deliver most of the value; the N=1 collapse is the radical end of the spectrum.

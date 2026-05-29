@@ -10,7 +10,7 @@ Each playbook gives the **Context Entropy**, the **personas** involved, the **st
 **Entropy:** High (13) overall, but decomposed into Low‑entropy slices · **Personas:** all four
 
 1. **Frame** the product as 3–6 bounded contexts (e.g. `auth`, `billing`, `dashboard`). Draw the boundaries before writing a line.
-2. Set up the [Zero‑Ops stack](Module-4:-The-Lean-SAE-Tech-Stack) and repo [scaffold + `.cursorrules`](Agent-Setup-and-Configuration).
+2. Set up the [Zero‑Ops stack](Module-4-The-Lean-SAE-Tech-Stack) and repo [scaffold + `.cursorrules`](Agent-Setup-and-Configuration).
 3. Write the **spec for the thinnest end‑to‑end slice first** (usually auth + one core entity). Ship it before specing the rest.
 4. Run the [lifecycle](The-End-to-End-Lifecycle) per slice. Resist building horizontally ("all the schemas, then all the APIs").
 5. Wire telemetry early so the self‑healing loop exists from day one.
@@ -90,7 +90,7 @@ Each playbook gives the **Context Entropy**, the **personas** involved, the **st
 **Entropy:** variable — triage first · **Personas:** Conductor, Engineer, Guardian
 
 1. **Stabilize** before you fix: roll back or feature‑flag off the bad change. Restore service first.
-2. Feed the captured stack trace / error payload into the [self‑healing loop](Module-5:-Project-Navigation-&-Metrics).
+2. Feed the captured stack trace / error payload into the [self‑healing loop](Module-5-Project-Navigation-and-Metrics).
 3. The agent cross‑references trace ↔ codebase and drafts a **spec amendment** (root cause), not a raw patch.
 4. You **review the amendment** — never auto‑apply a fix to auth, payments, or data deletion.
 5. Add a regression test that reproduces the incident before shipping the fix.
@@ -103,7 +103,7 @@ Each playbook gives the **Context Entropy**, the **personas** involved, the **st
 ## 8 · Onboarding a legacy monolith
 **Entropy:** High (13) · **Personas:** Conductor, Engineer
 
-1. The monolith likely **violates [AI hygiene](Module-2:-Core-Pillars-of-SAE-Architecture)** — don't expect clean generation against it yet.
+1. The monolith likely **violates [AI hygiene](Module-2-Core-Pillars-of-SAE-Architecture)** — don't expect clean generation against it yet.
 2. **Reverse‑engineer specs** for the most active areas first (Engineer reads code → drafts spec → you correct it).
 3. Carve out **one bounded context** at a time behind a clean seam; refactor toward small, cohesive files.
 4. Only after a context is isolated and spec'd do you run the full lifecycle on it.

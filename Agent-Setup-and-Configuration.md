@@ -1,6 +1,6 @@
 # Agent Setup & Configuration
 
-> **Status: Complete** · `[Contributions Welcome ✍️]` — share your `.cursorrules` and persona prompts. The practical wiring behind the [Digital Org Chart](Module-3:-The-Digital-Org-Chart).
+> **Status: Complete** · `[Contributions Welcome ✍️]` — share your `.cursorrules` and persona prompts. The practical wiring behind the [Digital Org Chart](Module-3-The-Digital-Org-Chart).
 
 Principles need plumbing. This page is the copy‑paste starting point: repo scaffold, the `.cursorrules` that encode your guardrails, persona prompt templates, and how to wire the Guardian sandbox and the self‑healing loop.
 
@@ -8,7 +8,7 @@ Principles need plumbing. This page is the copy‑paste starting point: repo sca
 
 ## 1 · Repo scaffold
 
-The [AI‑hygiene layout](Module-2:-Core-Pillars-of-SAE-Architecture), ready to clone:
+The [AI‑hygiene layout](Module-2-Core-Pillars-of-SAE-Architecture), ready to clone:
 
 ```
 📂 project/
@@ -118,7 +118,7 @@ The Guardian runs continuously and adversarially, isolated from production:
 
 ## 5 · Wiring the self‑healing loop
 
-To make [Module 5's](Module-5:-Project-Navigation-&-Metrics) feedback circle real:
+To make [Module 5's](Module-5-Project-Navigation-and-Metrics) feedback circle real:
 
 1. **Capture** — structured logging + error/exception tracking in production.
 2. **Route** — on an exception, ship the stack trace + payload into an agent context.
@@ -130,7 +130,7 @@ To make [Module 5's](Module-5:-Project-Navigation-&-Metrics) feedback circle rea
 
 ## 6 · Model selection
 
-Match the model tier to the [Context Entropy](Module-5:-Project-Navigation-&-Metrics) of the task — frontier models for high‑entropy architecture and adversarial review, faster/cheaper tiers for low‑entropy mechanical edits. Track the effect on [cost per change](KPIs-and-Metrics). Default to the most capable model when a change touches a [high‑blast‑radius](Risks-Security-and-Governance) area, regardless of entropy.
+Match the model tier to the [Context Entropy](Module-5-Project-Navigation-and-Metrics) of the task — frontier models for high‑entropy architecture and adversarial review, faster/cheaper tiers for low‑entropy mechanical edits. Track the effect on [cost per change](KPIs-and-Metrics). Default to the most capable model when a change touches a [high‑blast‑radius](Risks-Security-and-Governance) area, regardless of entropy.
 
 > **Reality check.** Tooling is the *easy* 20% — copy these templates and you're running in an hour. The hard 80% is the judgment: knowing when the agent is confidently wrong, when a "low‑entropy" change is high‑stakes, and when to stop and spec instead of generate. Configuration removes friction; it does not remove the need for an operator who can actually evaluate the output. See [When NOT to Use SAE](When-Not-to-Use-SAE).
 

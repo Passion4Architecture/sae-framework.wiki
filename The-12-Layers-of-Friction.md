@@ -34,15 +34,15 @@ Each layer is shown as it behaves in a **legacy organization** versus how it **c
 |---|---|---|---|
 | 1 | **Executive Mandate** | Vision siloed from technical reality | Operator validates feasibility against live model/API capability instantly |
 | 2 | **Portfolio PM Alignment** | Protracted debates over human‑resource budgets | No headcount to allocate; capacity is context, not people |
-| 3 | **Product Manager Spec (PRD)** | Ambiguous text written without capability checks | Replaced by a machine‑readable Markdown spec (see [SDD](Module-2:-Core-Pillars-of-SAE-Architecture)) |
+| 3 | **Product Manager Spec (PRD)** | Ambiguous text written without capability checks | Replaced by a machine‑readable Markdown spec (see [SDD](Module-2-Core-Pillars-of-SAE-Architecture)) |
 | 4 | **UI/UX Wireframe** | Static Figma mocks ignoring generative UI primitives | Generative UI compiles semantic components directly from intent |
 | 5 | **Enterprise Architect Review** | Slow top‑down governance on legacy paradigms | Operator *is* the architect; review happens in the same loop as creation |
-| 6 | **Eng Manager Sprint Planning** | Ideas fragmented into arbitrary tickets & story points | Measured by [Context Entropy](Module-5:-Project-Navigation-&-Metrics), not velocity theatre |
+| 6 | **Eng Manager Sprint Planning** | Ideas fragmented into arbitrary tickets & story points | Measured by [Context Entropy](Module-5-Project-Navigation-and-Metrics), not velocity theatre |
 | 7 | **Frontend Execution** | Manual layout code and component state | Generated end‑to‑end inside a vertical slice |
 | 8 | **Backend Execution** | Hand‑written CRUD, schemas, API boilerplate | Scaffolded instantly, mapped to the same slice |
-| 9 | **Code Review & PR** | Async human validation → multi‑day blocking | Operator review + autonomous [Guardian](Module-3:-The-Digital-Org-Chart) checks in‑loop |
+| 9 | **Code Review & PR** | Async human validation → multi‑day blocking | Operator review + autonomous [Guardian](Module-3-The-Digital-Org-Chart) checks in‑loop |
 | 10 | **QA / Testing Protocol** | Separated pipeline that lags feature work | Continuous adversarial testing in a sandbox, co‑located with creation |
-| 11 | **DevOps & CI/CD** | Server config, env sync, deployment overhead | [Zero‑Ops stack](Module-4:-The-Lean-SAE-Tech-Stack) — provisioning and routing are managed |
+| 11 | **DevOps & CI/CD** | Server config, env sync, deployment overhead | [Zero‑Ops stack](Module-4-The-Lean-SAE-Tech-Stack) — provisioning and routing are managed |
 | 12 | **Change Management Sign‑off** | Bureaucratic checklists detached from telemetry | Gated by automated telemetry and the self‑healing feedback loop |
 
 ---

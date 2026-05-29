@@ -2,7 +2,7 @@
 
 > **Status: Complete** · The canonical SAE operating loop — how a single operator takes an idea from intent to production and keeps it healthy.
 
-[Modules 1–5](Module-1:-The-Sovereign-Paradigm-Shifts) define the *principles*. This page is the **operating model**: the repeatable cycle you run for every unit of work, the persona that owns each phase, the artifact it produces, and the gate it must pass.
+[Modules 1–5](Module-1-The-Sovereign-Paradigm-Shifts) define the *principles*. This page is the **operating model**: the repeatable cycle you run for every unit of work, the persona that owns each phase, the artifact it produces, and the gate it must pass.
 
 ---
 
@@ -20,7 +20,7 @@
    └────────────────────────── telemetry / incidents ──────────────────────┘
 ```
 
-The loop is **spec‑centric**: every change — feature, fix, or refactor — re‑enters at **Spec**, never at the code. That single discipline keeps the source of truth authoritative (see [SDD in Module 2](Module-2:-Core-Pillars-of-SAE-Architecture)).
+The loop is **spec‑centric**: every change — feature, fix, or refactor — re‑enters at **Spec**, never at the code. That single discipline keeps the source of truth authoritative (see [SDD in Module 2](Module-2-Core-Pillars-of-SAE-Architecture)).
 
 ---
 
@@ -28,7 +28,7 @@ The loop is **spec‑centric**: every change — feature, fix, or refactor — r
 
 | # | Phase | Owner | Input | Output | Exit gate |
 |---|---|---|---|---|---|
-| 0 | **Frame** | Conductor | Idea / business rule | Intent + [entropy](Module-5:-Project-Navigation-&-Metrics) rating + blast radius | Scope and risk are explicit |
+| 0 | **Frame** | Conductor | Idea / business rule | Intent + [entropy](Module-5-Project-Navigation-and-Metrics) rating + blast radius | Scope and risk are explicit |
 | 1 | **Spec** | Conductor | Intent | Bounded‑context [spec](SDD-Spec-Template) (incl. edge cases) | Every behaviour & edge case written |
 | 2 | **Prime** | Conductor | Spec + repo state | Loaded context window, `.cursorrules` | Agent has *only* what it needs |
 | 3 | **Generate** | Engineer / Visualizer | Spec + context | Vertical slice (schema→API→state→UI) | Slice compiles & maps end‑to‑end |
@@ -49,7 +49,7 @@ The loop is **spec‑centric**: every change — feature, fix, or refactor — r
 
 **2 · Prime.** Give the agent the spec, the relevant slice, and `.cursorrules` — and *nothing else*. Context discipline is what keeps generation precise; see [Operator Techniques](Operator-Techniques).
 
-**3 · Generate.** Build the whole [vertical slice](Module-2:-Core-Pillars-of-SAE-Architecture) in one cycle so layers align by construction. UI‑heavy work routes through the [Visualizer](Module-3:-The-Digital-Org-Chart).
+**3 · Generate.** Build the whole [vertical slice](Module-2-Core-Pillars-of-SAE-Architecture) in one cycle so layers align by construction. UI‑heavy work routes through the [Visualizer](Module-3-The-Digital-Org-Chart).
 
 **4 · Review.** You are auditing for **structural drift** — does the API shape match the UI's expectations, do types match the schema, did the agent invent scope the spec didn't ask for?
 
@@ -57,9 +57,9 @@ The loop is **spec‑centric**: every change — feature, fix, or refactor — r
 
 **6 · Reconcile.** If Guard or a hot‑fix changed behaviour, **update the spec before moving on**. Skipping this is the #1 way the framework decays (see [stale‑spec failure mode](When-Not-to-Use-SAE)).
 
-**7 · Ship.** Git‑push deploy on a [Zero‑Ops stack](Module-4:-The-Lean-SAE-Tech-Stack). Anything touching auth, payments, or data deletion gets an explicit human gate — never auto.
+**7 · Ship.** Git‑push deploy on a [Zero‑Ops stack](Module-4-The-Lean-SAE-Tech-Stack). Anything touching auth, payments, or data deletion gets an explicit human gate — never auto.
 
-**8–9 · Observe & Maintain.** The [self‑healing circle](Module-5:-Project-Navigation-&-Metrics): telemetry feeds an agent that drafts a **spec amendment**, you approve, the loop re‑runs. Maintenance is just the loop re‑entering at Spec.
+**8–9 · Observe & Maintain.** The [self‑healing circle](Module-5-Project-Navigation-and-Metrics): telemetry feeds an agent that drafts a **spec amendment**, you approve, the loop re‑runs. Maintenance is just the loop re‑entering at Spec.
 
 ---
 

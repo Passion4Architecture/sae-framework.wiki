@@ -1,6 +1,6 @@
 # KPIs & Metrics
 
-> **Status: Complete** · What a team of one actually measures. [Module 5](Module-5:-Project-Navigation-&-Metrics) introduces Context Entropy as the *sizing* unit; this page is the full **measurement system**.
+> **Status: Complete** · What a team of one actually measures. [Module 5](Module-5-Project-Navigation-and-Metrics) introduces Context Entropy as the *sizing* unit; this page is the full **measurement system**.
 
 Legacy metrics (story points, velocity, burndown, lines of code) measure **collective human effort and coordination**. With N = 1 and free code generation, they're noise. The SAE measures **flow, quality, and spec health** — and guards against gaming each one.
 
@@ -68,4 +68,4 @@ You don't need all of the above. If you track **four**, track these — they cov
 
 ---
 
-**See also:** [The End‑to‑End Lifecycle](The-End-to-End-Lifecycle) (which phase each metric measures) · [Best Practices](Best-Practices) · [Module 5: Project Navigation & Metrics](Module-5:-Project-Navigation-&-Metrics).
+**See also:** [The End‑to‑End Lifecycle](The-End-to-End-Lifecycle) (which phase each metric measures) · [Best Practices](Best-Practices) · [Module 5: Project Navigation & Metrics](Module-5-Project-Navigation-and-Metrics).

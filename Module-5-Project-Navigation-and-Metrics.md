@@ -54,7 +54,7 @@ With one operator owning the whole lifecycle, the loop from **production anomaly
 3. The agent cross‑references the stack trace against the codebase, isolates the root cause, and drafts the exact **spec amendment** (not a raw code patch) needed to fix it.
 4. The operator reviews the amendment, approves the correction, and the Zero‑Ops pipeline ships it.
 
-Note the discipline carried from [Module 2](Module-2:-Core-Pillars-of-SAE-Architecture): the fix flows through the **spec**, so the source of truth never drifts.
+Note the discipline carried from [Module 2](Module-2-Core-Pillars-of-SAE-Architecture): the fix flows through the **spec**, so the source of truth never drifts.
 
 > **Reality check.** "One‑click fix" is the goal state for *well‑understood, low‑blast‑radius* bugs. The human approval step is **not** a rubber stamp — it is the control that keeps an auto‑remediation loop from confidently shipping a wrong fix to production and then "healing" the symptom while masking the real cause. Keep the loop **proposing**, keep the human **deciding**, and never auto‑apply to anything touching auth, payments, or data deletion.
 

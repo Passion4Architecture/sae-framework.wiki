@@ -12,7 +12,7 @@ These are new failure modes the legacy process never had to think about:
 
 | Risk | What it looks like | Mitigation |
 |---|---|---|
-| **Hallucinated correctness** | Code that looks right, reads right, and is subtly wrong | Fresh‑context adversarial verification ([Guardian](Module-3:-The-Digital-Org-Chart)); "refute, don't confirm" |
+| **Hallucinated correctness** | Code that looks right, reads right, and is subtly wrong | Fresh‑context adversarial verification ([Guardian](Module-3-The-Digital-Org-Chart)); "refute, don't confirm" |
 | **Insecure generated code** | Missing authZ, injection‑prone queries, weak crypto defaults | Security checks in the spec + a dedicated security‑lens review pass |
 | **Prompt injection** | Untrusted input (docs, web content, user data) hijacks an agent's instructions | Never let untrusted content carry authority; isolate tool access; treat agent output as untrusted until verified |
 | **Silent scope creep** | Agent "helpfully" changes things you didn't ask for | Diff‑driven review; flag unrequested changes |
@@ -38,7 +38,7 @@ These are new failure modes the legacy process never had to think about:
 | Consider | Questions to answer before shipping |
 |---|---|
 | **PII / sensitive data** | What personal data flows through the system? Is it minimized, encrypted, and access‑controlled? |
-| **Data residency** | Does your [Zero‑Ops platform](Module-4:-The-Lean-SAE-Tech-Stack) store data in a region your jurisdiction/customer requires? Verify *before* committing. |
+| **Data residency** | Does your [Zero‑Ops platform](Module-4-The-Lean-SAE-Tech-Stack) store data in a region your jurisdiction/customer requires? Verify *before* committing. |
 | **Regulatory regime** | GDPR, HIPAA, SOC 2, PCI‑DSS? Some mandate controls (independent review, change sign‑off) you **cannot** collapse — see [When NOT to Use SAE](When-Not-to-Use-SAE). |
 | **Sending data to model providers** | What leaves your boundary in prompts/telemetry? Is that contractually and legally allowed for this data class? |
 | **Right to deletion / retention** | Can you actually delete a user's data on request across every managed service? |
@@ -62,7 +62,7 @@ The hardest governance problem in SAE isn't bureaucracy — it's that **one pers
 
 | Consider | Guidance |
 |---|---|
-| **Token spend** | Match model tier to [entropy](Module-5:-Project-Navigation-&-Metrics); don't burn frontier tokens on trivial edits. Track [cost per change](KPIs-and-Metrics). |
+| **Token spend** | Match model tier to [entropy](Module-5-Project-Navigation-and-Metrics); don't burn frontier tokens on trivial edits. Track [cost per change](KPIs-and-Metrics). |
 | **Platform spend at scale** | Managed/serverless pricing can surprise you as usage grows — model it before you depend on it. |
 | **Vendor lock‑in** | Favour standard exit formats (plain Postgres you can `pg_dump`, portable components). Zero‑Ops should never become zero‑leverage. |
 | **Exit plan** | For each critical dependency, know how you'd migrate off it. If you can't answer, that's concentration risk. |
@@ -89,4 +89,4 @@ Run this before anything touching real users or data goes live:
 
 ---
 
-**See also:** [When NOT to Use SAE](When-Not-to-Use-SAE) · [Best Practices](Best-Practices) · [Module 4: The Lean SAE Tech Stack](Module-4:-The-Lean-SAE-Tech-Stack).
+**See also:** [When NOT to Use SAE](When-Not-to-Use-SAE) · [Best Practices](Best-Practices) · [Module 4: The Lean SAE Tech Stack](Module-4-The-Lean-SAE-Tech-Stack).

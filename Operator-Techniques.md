@@ -16,7 +16,7 @@ Principles tell you what to aim for; techniques are the muscle memory. Each belo
 ### 2 · Bounded‑context isolation
 **When:** Any multi‑file change.
 **How:** Keep the agent inside one `features/<slice>/` folder. If it needs another context's data, expose a narrow contract instead of letting it read across the boundary.
-**Prevents:** Accidental coupling and the "spaghetti" that destroys [AI readability](Module-2:-Core-Pillars-of-SAE-Architecture).
+**Prevents:** Accidental coupling and the "spaghetti" that destroys [AI readability](Module-2-Core-Pillars-of-SAE-Architecture).
 
 ### 3 · Context‑window hygiene
 **When:** Long sessions; when answers start drifting.
@@ -74,7 +74,7 @@ Principles tell you what to aim for; techniques are the muscle memory. Each belo
 Structure generation prompts in three parts: **what** to build (intent), **boundaries** it must respect (constraints, from `.cursorrules` + spec), and **how you'll judge it** (acceptance criteria). The acceptance criteria double as the Guardian's test list.
 
 ### 12 · Name the entropy, set the ceremony
-Open a task by stating its [Context Entropy](Module-5:-Project-Navigation-&-Metrics). "This is a 13" tells *you* to stop and spec; "this is a 2" tells you to just do it. The label calibrates your own effort.
+Open a task by stating its [Context Entropy](Module-5-Project-Navigation-and-Metrics). "This is a 13" tells *you* to stop and spec; "this is a 2" tells you to just do it. The label calibrates your own effort.
 
 ### 13 · Guardrail prompts (`.cursorrules`)
 Encode non‑negotiables once — file‑size limits, "spec is source of truth," "never cross bounded contexts," "no secrets in code" — so you don't re‑type them every prompt. See [Agent Setup & Configuration](Agent-Setup-and-Configuration).
@@ -84,7 +84,7 @@ Encode non‑negotiables once — file‑size limits, "spec is source of truth,"
 ## Orchestration patterns
 
 ### 14 · One persona, one job
-Don't ask the Engineer to also QA its own work. Route UI to the [Visualizer](Module-3:-The-Digital-Org-Chart), logic to the Engineer, breakage to the Guardian — even if it's the same underlying model wearing different hats in different sessions. Separation of concerns is the point.
+Don't ask the Engineer to also QA its own work. Route UI to the [Visualizer](Module-3-The-Digital-Org-Chart), logic to the Engineer, breakage to the Guardian — even if it's the same underlying model wearing different hats in different sessions. Separation of concerns is the point.
 
 ### 15 · Human gate on irreversibles
 Auth, payments, data deletion, schema drops, and external sends **never** auto‑apply. The agent proposes; you decide. Automate the reversible; gate the irreversible.

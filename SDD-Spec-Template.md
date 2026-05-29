@@ -1,6 +1,6 @@
 # SDD Spec Template
 
-> The Markdown specification is the **source of truth** in [Spec‑Driven Development](Module-2:-Core-Pillars-of-SAE-Architecture). Code is generated from it; bugs are fixed by editing it first. Copy the template below into `specs/<slice>.md`.
+> The Markdown specification is the **source of truth** in [Spec‑Driven Development](Module-2-Core-Pillars-of-SAE-Architecture). Code is generated from it; bugs are fixed by editing it first. Copy the template below into `specs/<slice>.md`.
 
 ---
 
@@ -62,7 +62,7 @@ Checklist the Guardian verifies before this slice ships:
 
 1. **Specify behaviour, not implementation.** Say *what* must be true, not *how* to code it — leave the how to the Engineer.
 2. **Edge cases are the spec.** A spec without edge cases is a wish. Most generation defects trace to an unspecified boundary.
-3. **One bounded context per file.** If a spec needs to describe two domains, split it — mirror [Module 2's](Module-2:-Core-Pillars-of-SAE-Architecture) isolation rule.
+3. **One bounded context per file.** If a spec needs to describe two domains, split it — mirror [Module 2's](Module-2-Core-Pillars-of-SAE-Architecture) isolation rule.
 4. **The spec is versioned with the code.** Commit `specs/` alongside `src/`. A change to behaviour is a change to the spec, full stop.
 5. **Acceptance criteria are testable.** If the Guardian can't turn a line into a test, rewrite it until it can.
 
