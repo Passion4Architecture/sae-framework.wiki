@@ -1,7 +1,16 @@
 ### 📘 The SAE Playbook
 * [Home](Home)
 * [Framework at a Glance](Framework-at-a-Glance)
+
+### 📜 The Canon
+* [The SAE Manifesto](The-SAE-Manifesto)
+* [First Principles](First-Principles)
+
+### 🧭 The Problem & Positioning
 * [The 12 Layers of Friction](The-12-Layers-of-Friction)
+* [Evolution: Waterfall → Agile → SAFe → SAE](Evolution-and-Positioning)
+* [Where SAE Sits](Where-SAE-Sits)
+* [Objections](Objections)
 
 ### 🏗️ Core Framework Modules
 * [Module 1: The Sovereign Paradigm Shifts](Module-1-The-Sovereign-Paradigm-Shifts)
@@ -23,6 +32,7 @@
 * [Agent Setup & Configuration](Agent-Setup-and-Configuration)
 * [SDD Spec Template](SDD-Spec-Template)
 * [Glossary](Glossary)
+* [FAQ](FAQ)
 * [When NOT to Use SAE](When-Not-to-Use-SAE)
 
 ### 🤝 Community Zone

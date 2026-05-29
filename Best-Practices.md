@@ -73,7 +73,7 @@ Organized by area. Each is a **Do / Don't** pair so the boundary is unambiguous.
 
 ## The five non‑negotiables
 
-If you forget everything else, keep these:
+These are the operational face of the canonical [First Principles](First-Principles) (P2, P3, P5, P4, P6). If you forget everything else, keep these:
 
 1. **The spec is the source of truth.** Code that disagrees with the spec is a bug in one of them — reconcile immediately.
 2. **The writer never judges its own work.** Verify in a fresh, adversarial context.

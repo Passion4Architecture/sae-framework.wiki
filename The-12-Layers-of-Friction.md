@@ -22,7 +22,7 @@ $$C = \frac{12(12-1)}{2} = 66 \text{ distinct interaction pathways}$$
 
 Every one of those 66 pathways is a place where intent degrades, context is lost, and a meeting gets scheduled.
 
-**The SAE move:** collapse $N$ to **1**. A single operator orchestrating a calibrated multi‑agent AI engine drops coordination complexity from a quadratic curve $O(N^2)$ to a constant $O(1)$. The 12 layers below are exposed not as a safety net, but as an obsolete liability.
+**The SAE move:** collapse $N$ to **1**. A single operator orchestrating a calibrated multi‑agent AI engine drops coordination complexity from a quadratic curve $O(N^2)$ to a constant $O(1)$. The 12 layers below are exposed as accumulated **hand‑off latency to strip** — while keeping every ounce of the diligence each layer was meant to provide. *Collapse the hand‑off, not the headcount.*
 
 ---
 
