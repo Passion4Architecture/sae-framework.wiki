@@ -1,11 +1,50 @@
-# Welcome to the Sovereign Architect-Engineer (SAE) Framework Wiki
+# The Sovereign Architect‑Engineer (SAE) Framework
 
-This is the living, community-driven playbook for full-lifecycle software delivery in the AI era. 
+> **Agile has become corporate malpractice. The reign of the Sovereign Architect‑Engineer begins.**
 
-### Why this framework exists:
-The cost of code syntax, infrastructure provisioning, and boilerplate generation has dropped to zero. The new bottleneck is human alignment. The SAE framework provides the operational philosophy, software architecture design principles, and automated tooling strategies required for a single expert to out-build legacy cross-functional teams.
+This is the living, community‑driven playbook for **full‑lifecycle software delivery in the AI era** — a methodology for the single expert who designs, builds, tests, and ships enterprise‑grade software end‑to‑end.
 
-### Quick Start:
-1. Familiarize yourself with the core problem: [The 12 Layers of Friction](The-12-Layers-of-Friction).
-2. Explore our current playbook modules using the sidebar.
-3. Check the `[Contributions Welcome]` tags throughout this wiki to see where you can submit pull requests, tool reviews, or case studies.
+---
+
+### Why this framework exists
+
+The cost of code syntax, infrastructure provisioning, and boilerplate generation has collapsed toward **zero**. The constraint that used to dominate delivery — typing speed, headcount, syntax fluency — is no longer the bottleneck.
+
+**The new bottleneck is human clarity.**
+
+The SAE Framework provides the operational philosophy, architecture principles, and tooling strategy that let one person with deep domain insight and sharp structural vision out‑build a legacy cross‑functional team — by orchestrating **digital context** instead of managing **human headcount**.
+
+---
+
+### What the SAE is — and is not
+
+| The SAE **is** | The SAE **is not** |
+|---|---|
+| A high‑level systems designer who conducts AI execution | A faster typist |
+| Accountable for architecture, edge cases, and intent | Hands‑off — you still own every decision |
+| A method for collapsing coordination overhead | A license to skip thinking, testing, or security |
+| Best for greenfield, solo, and small‑team work | A drop‑in replacement for every regulated enterprise process |
+
+> **Reality check.** This framework is deliberately bold. Where a claim has limits — testing, security, compliance, team scale — you'll find a **Reality Check** callout like this one. Read them. The framework wins on honesty, not hype. See **[When NOT to Use SAE](When-Not-to-Use-SAE)**.
+
+---
+
+### Quick start
+
+1. Understand the core problem → **[The 12 Layers of Friction](The-12-Layers-of-Friction)**
+2. Read the paradigm → **[Module 1: The Sovereign Paradigm Shifts](Module-1:-The-Sovereign-Paradigm-Shifts)**
+3. Build your first vertical slice → **[Getting Started](Getting-Started)**
+4. Look for `[Contributions Welcome ✍️]` tags throughout the wiki — that's where you can submit tools, case studies, and templates.
+
+---
+
+### Map of the playbook
+
+- **The Problem** — [The 12 Layers of Friction](The-12-Layers-of-Friction)
+- **The Framework** — [Module 1](Module-1:-The-Sovereign-Paradigm-Shifts) · [Module 2](Module-2:-Core-Pillars-of-SAE-Architecture) · [Module 3](Module-3:-The-Digital-Org-Chart) · [Module 4](Module-4:-The-Lean-SAE-Tech-Stack) · [Module 5](Module-5:-Project-Navigation-&-Metrics)
+- **The Toolkit** — [Getting Started](Getting-Started) · [SDD Spec Template](SDD-Spec-Template) · [Glossary](Glossary)
+- **The Community** — [Contribution Guidelines](Contribution-Guidelines) · [Approved Zero‑Ops Tooling List](Approved-Zero-Ops-Tooling-List) · [Solo Production Case Studies](Solo-Production-Case-Studies)
+
+---
+
+*Maintained by Sanjeev Azad · Licensed MIT · Contributions welcome.*
