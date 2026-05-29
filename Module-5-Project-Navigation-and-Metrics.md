@@ -8,6 +8,8 @@
 
 Story points, burndown charts, and man‑months exist to measure **collective human effort** and time spent in alignment. For a solo operator they are meaningless. The SAE measures execution complexity using **Context Entropy Ratings** — how much context preparation a task demands before generation.
 
+![Context Entropy scale from 1 to 13: Low (1–3) minimal prep, minutes; Medium (5–8) audit the spec first, under an hour; High (13) redefine boundaries first, an afternoon](assets/context-entropy.svg)
+
 | Rating | Band | Description | Prep required | Expected time |
 |---|---|---|---|---|
 | **1–3** | Low entropy | Linear feature addition inside a single, tightly‑constrained bounded context | Minimal — fire the agent | Minutes |
@@ -25,6 +27,8 @@ The scale is **Fibonacci‑flavoured** to reflect that entropy compounds — a "
 ## 5.2 The Real‑Time Feedback Sandbox
 
 With one operator owning the whole lifecycle, the loop from **production anomaly → code fix** must be automated. The SAE builds a **self‑healing circle**:
+
+![The self-healing loop: production telemetry feeds an agent that diagnoses root cause and drafts a spec amendment, the human reviews and approves it, and the Zero-Ops pipeline ships the fix back to production](assets/self-healing-loop.svg)
 
 ```
                 ┌─────────────────────────────────────────┐

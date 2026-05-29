@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+  <rect x="0.5" y="0.5" width="1099" height="439" rx="18" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="40" y="46" fill="#0f172a" font-size="23" font-weight="800">The Self-Healing Loop</text>
+  <text x="40" y="71" fill="#64748b" font-size="14">Production telemetry becomes a spec amendment you approve — the fix flows through the spec, not a raw patch.</text>
+
+  <!-- 5 nodes around a loop (horizontal with return) -->
+  <!-- 1 Production -->
+  <rect x="40" y="120" width="180" height="86" rx="12" fill="#fffbeb" stroke="#fde68a"/>
+  <text x="130" y="150" fill="#b45309" font-size="11" font-weight="800" text-anchor="middle" letter-spacing="1">PRODUCTION</text>
+  <text x="130" y="174" fill="#0f172a" font-size="14.5" font-weight="700" text-anchor="middle">Telemetry,</text>
+  <text x="130" y="192" fill="#0f172a" font-size="14.5" font-weight="700" text-anchor="middle">traces, errors</text>
+  <!-- 2 Diagnose -->
+  <rect x="262" y="120" width="180" height="86" rx="12" fill="#f0f9ff" stroke="#bae6fd"/>
+  <text x="352" y="150" fill="#0284c7" font-size="11" font-weight="800" text-anchor="middle" letter-spacing="1">AGENT</text>
+  <text x="352" y="174" fill="#0f172a" font-size="14.5" font-weight="700" text-anchor="middle">Cross-ref trace</text>
+  <text x="352" y="192" fill="#0f172a" font-size="14.5" font-weight="700" text-anchor="middle">↔ codebase</text>
+  <!-- 3 Draft amendment -->
+  <rect x="484" y="120" width="180" height="86" rx="12" fill="#f0f9ff" stroke="#bae6fd"/>
+  <text x="574" y="150" fill="#0284c7" font-size="11" font-weight="800" text-anchor="middle" letter-spacing="1">AGENT</text>
+  <text x="574" y="174" fill="#0f172a" font-size="14.5" font-weight="700" text-anchor="middle">Draft a SPEC</text>
+  <text x="574" y="192" fill="#0f172a" font-size="14.5" font-weight="700" text-anchor="middle">amendment</text>
+  <!-- 4 Human gate -->
+  <rect x="706" y="116" width="180" height="94" rx="12" fill="#e0e7ff" stroke="#6366f1" stroke-width="2"/>
+  <text x="796" y="146" fill="#4f46e5" font-size="11" font-weight="800" text-anchor="middle" letter-spacing="1">HUMAN · P5</text>
+  <text x="796" y="170" fill="#0f172a" font-size="14.5" font-weight="800" text-anchor="middle">Review &amp;</text>
+  <text x="796" y="188" fill="#0f172a" font-size="14.5" font-weight="800" text-anchor="middle">approve</text>
+  <text x="796" y="204" fill="#6366f1" font-size="11" text-anchor="middle">not a rubber stamp</text>
+  <!-- 5 Ship -->
+  <rect x="928" y="120" width="132" height="86" rx="12" fill="#ecfdf5" stroke="#34d399" stroke-width="2"/>
+  <text x="994" y="150" fill="#059669" font-size="11" font-weight="800" text-anchor="middle" letter-spacing="1">ZERO-OPS</text>
+  <text x="994" y="178" fill="#0f172a" font-size="14.5" font-weight="800" text-anchor="middle">Ship the</text>
+  <text x="994" y="196" fill="#0f172a" font-size="14.5" font-weight="800" text-anchor="middle">fix</text>
+
+  <!-- forward arrows -->
+  <g stroke="#cbd5e1" stroke-width="2" fill="none"><path d="M220 163 H262"/><path d="M442 163 H484"/><path d="M664 163 H706"/><path d="M886 163 H928"/></g>
+  <g fill="#cbd5e1"><path d="M262 163 l-10 -5 v10 z"/><path d="M484 163 l-10 -5 v10 z"/><path d="M706 163 l-10 -5 v10 z"/><path d="M928 163 l-10 -5 v10 z"/></g>
+
+  <!-- return arc ship -> production -->
+  <path d="M994 206 V250 H130 V206" fill="none" stroke="#10b981" stroke-width="2" stroke-dasharray="6 5"/>
+  <path d="M130 208 l-5 -10 h10 z" fill="#10b981"/>
+  <text x="562" y="244" fill="#059669" font-size="12.5" font-weight="700" text-anchor="middle">back to production</text>
+
+  <!-- guardrail -->
+  <rect x="40" y="300" width="1020" height="100" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="60" y="328" fill="#0f172a" font-size="13" font-weight="800">THE LOOP PROPOSES — THE HUMAN DECIDES</text>
+  <text x="60" y="352" fill="#475569" font-size="13.5">The agent drafts the root-cause <tspan font-weight="700" fill="#0f172a">spec amendment</tspan>; it never auto-applies. Anything touching auth, payments, deletion, or schema</text>
+  <text x="60" y="372" fill="#475569" font-size="13.5">drops is gated by a human (P5). One-click approval is the goal state for well-understood, low-blast-radius bugs only.</text>
+  <text x="60" y="392" fill="#94a3b8" font-size="12.5">Reality check: a fast MTTR that masks the real cause is not healing — keep the human in the loop.</text>
+</svg>

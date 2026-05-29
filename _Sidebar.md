@@ -21,14 +21,21 @@
 
 ### 🔁 Practice & Execution
 * [The End‑to‑End Lifecycle](The-End-to-End-Lifecycle)
+* [Operator Competency Model](Operator-Competency-Model)
+* [The Verification Doctrine](The-Verification-Doctrine)
 * [Scenario Playbooks](Scenario-Playbooks)
 * [Operator Techniques](Operator-Techniques)
 * [Best Practices](Best-Practices)
+
+### 📊 Measurement, Maturity & Governance
 * [KPIs & Metrics](KPIs-and-Metrics)
+* [The Maturity Model](The-Maturity-Model)
+* [The Anti-Pattern Catalog](Anti-Pattern-Catalog)
 * [Risks, Security & Governance](Risks-Security-and-Governance)
 
 ### 🧰 The Toolkit
 * [Getting Started](Getting-Started)
+* [The Adoption Roadmap](The-Adoption-Roadmap)
 * [Agent Setup & Configuration](Agent-Setup-and-Configuration)
 * [SDD Spec Template](SDD-Spec-Template)
 * [Glossary](Glossary)

@@ -8,6 +8,8 @@ Most frameworks are a pile of tactics with no spine. SAE has a spine. Everything
 
 Read that twice. The rest of SAE is just what falls out when you take it seriously. The principles are numbered so they can be referenced precisely (**P1**–**P7**). When another page says "see **P3**," this is where it points.
 
+![First Principles map: P1 (clarity is the binding constraint) is the axiom; P2–P7 derive from it, and together they produce the Manifesto creed, the Four Pillars, the Digital Org Chart, and the five non-negotiables](assets/first-principles-map.svg)
+
 ---
 
 ## P1 — Clarity is the binding constraint.

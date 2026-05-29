@@ -60,12 +60,18 @@ In the SAE framework, writing code by hand is treated as an architectural failur
 
 ### The SDD protocol
 
+![Spec-Driven Development loop: the human writes/updates the spec, the Engineer generates code from it, the slice ships; any bug or change re-enters by editing the spec first — and the divergence between code and spec (drift) is measured](assets/sdd-loop.svg)
+
+<details><summary>Text version</summary>
+
 ```
 [Human writes spec (.md)] ──▶ [AI parses context] ──▶ [AI generates / alters codebase]
           ▲                                                          │
           │                                                          ▼
  [Human edits spec first] ◀── [Change / bug encountered] ◀──────── [Reality]
 ```
+
+</details>
 
 1. **The abstract manifest.** The operator writes a pristine spec in machine‑readable Markdown: DB schemas, API payload shapes, UI actions, and explicit edge cases.
 2. **Context injection.** The AI workspace parses the spec as an explicit system mandate.
