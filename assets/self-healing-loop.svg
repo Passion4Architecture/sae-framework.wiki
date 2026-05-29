@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" font-family="Manrope,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
   <rect x="0.5" y="0.5" width="1099" height="439" rx="18" fill="#ffffff" stroke="#e2e8f0"/>
   <text x="40" y="46" fill="#0f172a" font-size="23" font-weight="800">The Self-Healing Loop</text>
   <text x="40" y="71" fill="#64748b" font-size="14">Production telemetry becomes a spec amendment you approve — the fix flows through the spec, not a raw patch.</text>
@@ -20,11 +20,11 @@
   <text x="574" y="174" fill="#0f172a" font-size="14.5" font-weight="700" text-anchor="middle">Draft a SPEC</text>
   <text x="574" y="192" fill="#0f172a" font-size="14.5" font-weight="700" text-anchor="middle">amendment</text>
   <!-- 4 Human gate -->
-  <rect x="706" y="116" width="180" height="94" rx="12" fill="#e0e7ff" stroke="#6366f1" stroke-width="2"/>
-  <text x="796" y="146" fill="#4f46e5" font-size="11" font-weight="800" text-anchor="middle" letter-spacing="1">HUMAN · P5</text>
+  <rect x="706" y="116" width="180" height="94" rx="12" fill="#fbd6dd" stroke="#E60027" stroke-width="2"/>
+  <text x="796" y="146" fill="#b30020" font-size="11" font-weight="800" text-anchor="middle" letter-spacing="1">HUMAN · P5</text>
   <text x="796" y="170" fill="#0f172a" font-size="14.5" font-weight="800" text-anchor="middle">Review &amp;</text>
   <text x="796" y="188" fill="#0f172a" font-size="14.5" font-weight="800" text-anchor="middle">approve</text>
-  <text x="796" y="204" fill="#6366f1" font-size="11" text-anchor="middle">not a rubber stamp</text>
+  <text x="796" y="204" fill="#E60027" font-size="11" text-anchor="middle">not a rubber stamp</text>
   <!-- 5 Ship -->
   <rect x="928" y="120" width="132" height="86" rx="12" fill="#ecfdf5" stroke="#34d399" stroke-width="2"/>
   <text x="994" y="150" fill="#059669" font-size="11" font-weight="800" text-anchor="middle" letter-spacing="1">ZERO-OPS</text>
