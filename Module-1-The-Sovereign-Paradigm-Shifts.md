@@ -8,11 +8,7 @@ Three shifts turn a traditional engineering org into a single Sovereign Architec
 
 ## 1.1 The Death of the Friction Layer
 
-Traditional enterprise development is organized around **human communication scaling limits**, not technical execution limits. Add headcount and you add non‑linear coordination overhead, governed by Brooks's Law:
-
-$$C = \frac{N(N-1)}{2}$$
-
-A 12‑person squad yields **66** interaction pathways. Each is a point where intent degrades into ambiguity, and where a synchronizing meeting is born. This is the root cause of the [12 Layers of Bureaucratic Alignment](The-12-Layers-of-Friction).
+Traditional enterprise development is organized around **human communication scaling limits**, not technical execution limits. Add headcount and coordination overhead grows *quadratically* — Brooks's Law, [derived in full on The 12 Layers of Friction](The-12-Layers-of-Friction): a 12‑person squad already carries **66** communication pathways, each a point where intent degrades into ambiguity and a synchronizing meeting is born. That overhead is the root cause of the 12 Layers of Bureaucratic Alignment.
 
 The SAE Framework eliminates this network by collapsing team size $N$ to **1**. Replace human‑to‑human handoffs with one elite operator orchestrating a calibrated multi‑agent AI engine, and coordination complexity drops from $O(N^2)$ to a constant $O(1)$. AI executes the syntax layer instantaneously — exposing the 12 alignment layers not as a safety net but as an obsolete liability that delays time‑to‑market.
 
