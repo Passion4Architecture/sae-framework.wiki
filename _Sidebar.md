@@ -1,5 +1,6 @@
 ### 📘 The SAE Playbook
 * [Home](Home)
+* [Framework at a Glance](Framework-at-a-Glance)
 * [The 12 Layers of Friction](The-12-Layers-of-Friction)
 
 ### 🏗️ Core Framework Modules

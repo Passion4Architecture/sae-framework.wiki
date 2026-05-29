@@ -60,4 +60,6 @@ The Conductor closes every loop — the personas never sign off on their own wor
 
 ---
 
+▶ **Putting it into practice:** persona prompt templates in [Agent Setup & Configuration](Agent-Setup-and-Configuration) · the "one persona, one job" and adversarial‑review moves in [Operator Techniques](Operator-Techniques).
+
 **Next:** [Module 4: The Lean SAE Tech Stack →](Module-4:-The-Lean-SAE-Tech-Stack)

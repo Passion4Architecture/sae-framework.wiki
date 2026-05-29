@@ -60,4 +60,6 @@ Note the discipline carried from [Module 2](Module-2:-Core-Pillars-of-SAE-Archit
 
 ---
 
+▶ **Putting it into practice:** the full measurement system (flow / quality / health, starter scorecard, anti‑gaming) in [KPIs & Metrics](KPIs-and-Metrics) · where each metric is produced in [The End‑to‑End Lifecycle](The-End-to-End-Lifecycle).
+
 **You've completed the core playbook.** Next: build something → [Getting Started](Getting-Started), or contribute → [Contribution Guidelines](Contribution-Guidelines).

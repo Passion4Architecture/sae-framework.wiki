@@ -49,4 +49,6 @@ The defining leverage point is no longer semantic memorization or algorithmic pu
 
 ---
 
+▶ **Putting it into practice:** see the paradigm become a repeatable loop in [The End‑to‑End Lifecycle](The-End-to-End-Lifecycle).
+
 **Next:** [Module 2: Core Pillars of SAE Architecture →](Module-2:-Core-Pillars-of-SAE-Architecture)

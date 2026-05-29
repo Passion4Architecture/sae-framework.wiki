@@ -78,4 +78,6 @@ In the SAE framework, writing code by hand is treated as an architectural failur
 
 ---
 
+▶ **Putting it into practice:** [Operator Techniques](Operator-Techniques) (vertical slicing, spec‑first debugging) · [Best Practices](Best-Practices) (spec & context discipline) · [SDD Spec Template](SDD-Spec-Template) · [Agent Setup & Configuration](Agent-Setup-and-Configuration).
+
 **Next:** [Module 3: The Digital Org Chart →](Module-3:-The-Digital-Org-Chart)

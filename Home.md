@@ -46,6 +46,7 @@ The SAE Framework provides the operational philosophy, architecture principles, 
 
 ### Map of the playbook
 
+- **Start here** — [Framework at a Glance](Framework-at-a-Glance) (the whole framework on one page)
 - **The Problem** — [The 12 Layers of Friction](The-12-Layers-of-Friction)
 - **The Framework** — [Module 1](Module-1:-The-Sovereign-Paradigm-Shifts) · [Module 2](Module-2:-Core-Pillars-of-SAE-Architecture) · [Module 3](Module-3:-The-Digital-Org-Chart) · [Module 4](Module-4:-The-Lean-SAE-Tech-Stack) · [Module 5](Module-5:-Project-Navigation-&-Metrics)
 - **Practice & Execution** — [The End‑to‑End Lifecycle](The-End-to-End-Lifecycle) · [Scenario Playbooks](Scenario-Playbooks) · [Operator Techniques](Operator-Techniques) · [Best Practices](Best-Practices) · [KPIs & Metrics](KPIs-and-Metrics) · [Risks, Security & Governance](Risks-Security-and-Governance)
