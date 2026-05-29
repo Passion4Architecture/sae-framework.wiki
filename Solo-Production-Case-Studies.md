@@ -4,6 +4,8 @@
 
 Real stories of one operator shipping production software by collapsing the [12 layers](The-12-Layers-of-Friction). Honest accounts — including what went wrong — are worth far more than success theatre.
 
+> **This page is the framework's proof.** SAE makes its claims [honestly, as a hypothesis](Objections) — and this is where the hypothesis meets reality. Every submission that carries the [four-metric scorecard](KPIs-and-Metrics) (cycle time · regression escape rate · spec-drift time · blast-radius incidents) turns an assertion into evidence. We will publish the **failures and the limits**, not just the wins — that honesty is the point.
+
 ---
 
 ## Submission template

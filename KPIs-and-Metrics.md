@@ -4,6 +4,8 @@
 
 Legacy metrics (story points, velocity, burndown, lines of code) measure **collective human effort and coordination**. With N = 1 and free code generation, they're noise. The SAE measures **flow, quality, and spec health** — and guards against gaming each one.
 
+> **This kit is also the community's evidence engine.** SAE is stated honestly as a [falsifiable hypothesis with instrumentation](Objections), not a proven law — its [weakest point is the empty evidence base](When-Not-to-Use-SAE). The way that changes is operators running the loop and **publishing their before/after scorecards**. The four-metric scorecard below is the common unit: capture it, and add your numbers to [Solo Production Case Studies](Solo-Production-Case-Studies). The framework earns its claims by being measured, not asserted.
+
 ---
 
 ## The metric system
