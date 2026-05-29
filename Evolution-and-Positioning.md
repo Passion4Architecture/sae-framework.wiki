@@ -6,6 +6,8 @@ Every dominant methodology of the last fifty years optimized for **the binding c
 
 The thesis of this page is simple: **a methodology is a bet about what is scarce.** When the scarce thing changes, the machinery built to conserve the old scarce thing becomes overhead. SAE is not a rejection of Agile. It is the next **re-basing** — for an era in which the marginal cost of generating code approaches zero and the binding constraint becomes **clarity and verification**.
 
+![Evolution timeline: Waterfall (≈1970, scarce = change) → Agile/Scrum (1990s–2001, scarce = requirements uncertainty) → SAFe (2011, scarce = coordinating teams) → SAE (now, scarce = clarity & verification)](assets/evolution-timeline.svg)
+
 ---
 
 ## The four eras, and the constraint each one targeted

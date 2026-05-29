@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c0f16"/><stop offset="1" stop-color="#0a0c12"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1200" height="470" rx="18" fill="url(#bg)" stroke="#2a3243"/>
+  <!-- title -->
+  <text x="40" y="48" fill="#e8ecf4" font-size="24" font-weight="800">A methodology is a bet about what is scarce</text>
+  <text x="40" y="74" fill="#9aa6bc" font-size="14">Each era optimized for its binding constraint — and each became the next era's overhead.</text>
+
+  <!-- connecting baseline -->
+  <line x1="60" y1="250" x2="1140" y2="250" stroke="#2a3243" stroke-width="2"/>
+  <!-- arrows between -->
+  <g fill="#6b7689">
+    <path d="M323 250 l-12 -6 v12 z"/><path d="M613 250 l-12 -6 v12 z"/><path d="M903 250 l-12 -6 v12 z"/>
+  </g>
+
+  <!-- ERA CARDS -->
+  <!-- Waterfall -->
+  <g>
+    <rect x="40" y="110" width="265" height="280" rx="12" fill="#141925" stroke="#ff6b6b" stroke-opacity="0.45"/>
+    <circle cx="72" cy="250" r="9" fill="#ff6b6b"/>
+    <text x="60" y="148" fill="#ff6b6b" font-size="13" font-weight="700" letter-spacing="1.5">≈1970</text>
+    <text x="60" y="178" fill="#e8ecf4" font-size="22" font-weight="800">Waterfall</text>
+    <text x="60" y="214" fill="#9aa6bc" font-size="13" font-weight="700">SCARCE:</text>
+    <text x="60" y="234" fill="#e8ecf4" font-size="14" font-weight="600">Change is ruinously</text>
+    <text x="60" y="253" fill="#e8ecf4" font-size="14" font-weight="600">expensive</text>
+    <text x="60" y="300" fill="#6b7689" font-size="12.5" font-weight="700">BREAKS WHEN…</text>
+    <text x="60" y="322" fill="#9aa6bc" font-size="13">change becomes free —</text>
+    <text x="60" y="340" fill="#9aa6bc" font-size="13">the frozen plan is pure</text>
+    <text x="60" y="358" fill="#9aa6bc" font-size="13">waste; the gate is latency.</text>
+  </g>
+  <!-- Agile -->
+  <g>
+    <rect x="330" y="110" width="265" height="280" rx="12" fill="#141925" stroke="#fbbf24" stroke-opacity="0.45"/>
+    <circle cx="362" cy="250" r="9" fill="#fbbf24"/>
+    <text x="350" y="148" fill="#fbbf24" font-size="13" font-weight="700" letter-spacing="1.5">1990s–2001</text>
+    <text x="350" y="178" fill="#e8ecf4" font-size="22" font-weight="800">Agile / Scrum</text>
+    <text x="350" y="214" fill="#9aa6bc" font-size="13" font-weight="700">SCARCE:</text>
+    <text x="350" y="234" fill="#e8ecf4" font-size="14" font-weight="600">Requirements are</text>
+    <text x="350" y="253" fill="#e8ecf4" font-size="14" font-weight="600">uncertain</text>
+    <text x="350" y="300" fill="#6b7689" font-size="12.5" font-weight="700">BREAKS WHEN…</text>
+    <text x="350" y="322" fill="#9aa6bc" font-size="13">sprint capacity is no</text>
+    <text x="350" y="340" fill="#9aa6bc" font-size="13">longer the constraint —</text>
+    <text x="350" y="358" fill="#9aa6bc" font-size="13">ceremonies coordinate</text>
+    <text x="350" y="376" fill="#9aa6bc" font-size="13">humans who aren't the bottleneck.</text>
+  </g>
+  <!-- SAFe -->
+  <g>
+    <rect x="620" y="110" width="265" height="280" rx="12" fill="#141925" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <circle cx="652" cy="250" r="9" fill="#38bdf8"/>
+    <text x="640" y="148" fill="#38bdf8" font-size="13" font-weight="700" letter-spacing="1.5">2011</text>
+    <text x="640" y="178" fill="#e8ecf4" font-size="22" font-weight="800">SAFe</text>
+    <text x="640" y="214" fill="#9aa6bc" font-size="13" font-weight="700">SCARCE:</text>
+    <text x="640" y="234" fill="#e8ecf4" font-size="14" font-weight="600">Coordinating many</text>
+    <text x="640" y="253" fill="#e8ecf4" font-size="14" font-weight="600">Agile teams</text>
+    <text x="640" y="300" fill="#6b7689" font-size="12.5" font-weight="700">BREAKS WHEN…</text>
+    <text x="640" y="322" fill="#9aa6bc" font-size="13">execution collapses —</text>
+    <text x="640" y="340" fill="#9aa6bc" font-size="13">trains &amp; PI planning</text>
+    <text x="640" y="358" fill="#9aa6bc" font-size="13">synchronize hand-offs</text>
+    <text x="640" y="376" fill="#9aa6bc" font-size="13">that need not exist.</text>
+  </g>
+  <!-- SAE -->
+  <g>
+    <rect x="910" y="110" width="250" height="280" rx="12" fill="#161d2a" stroke="#34d399" stroke-opacity="0.7"/>
+    <circle cx="942" cy="250" r="10" fill="#34d399"/>
+    <text x="930" y="148" fill="#34d399" font-size="13" font-weight="700" letter-spacing="1.5">NOW</text>
+    <text x="930" y="178" fill="#e8ecf4" font-size="22" font-weight="800">SAE</text>
+    <text x="930" y="214" fill="#9aa6bc" font-size="13" font-weight="700">SCARCE:</text>
+    <text x="930" y="234" fill="#e8ecf4" font-size="14" font-weight="600">Clarity &amp; verification</text>
+    <text x="930" y="253" fill="#e8ecf4" font-size="14" font-weight="600">(code is ~free)</text>
+    <text x="930" y="300" fill="#34d399" font-size="12.5" font-weight="700">THE MOVE…</text>
+    <text x="930" y="322" fill="#9aa6bc" font-size="13">collapse the hand-off,</text>
+    <text x="930" y="340" fill="#9aa6bc" font-size="13">instrument the spec,</text>
+    <text x="930" y="358" fill="#9aa6bc" font-size="13">let a Guardian refute.</text>
+  </g>
+
+  <!-- footer caption -->
+  <text x="600" y="438" fill="#6b7689" font-size="13" text-anchor="middle">Waterfall minimized change · Agile made change cheap · SAFe coordinated change at scale · SAE re-bases the stack onto clarity + verification</text>
+</svg>
