@@ -9,8 +9,17 @@
 * [Module 4: The Lean SAE Tech Stack](Module-4:-The-Lean-SAE-Tech-Stack)
 * [Module 5: Project Navigation & Metrics](Module-5:-Project-Navigation-&-Metrics)
 
+### 🔁 Practice & Execution
+* [The End‑to‑End Lifecycle](The-End-to-End-Lifecycle)
+* [Scenario Playbooks](Scenario-Playbooks)
+* [Operator Techniques](Operator-Techniques)
+* [Best Practices](Best-Practices)
+* [KPIs & Metrics](KPIs-and-Metrics)
+* [Risks, Security & Governance](Risks-Security-and-Governance)
+
 ### 🧰 The Toolkit
 * [Getting Started](Getting-Started)
+* [Agent Setup & Configuration](Agent-Setup-and-Configuration)
 * [SDD Spec Template](SDD-Spec-Template)
 * [Glossary](Glossary)
 * [When NOT to Use SAE](When-Not-to-Use-SAE)
