@@ -2,9 +2,9 @@
 
 > **Agile has become corporate malpractice. The reign of the Sovereign Architect‑Engineer begins.**
 
-![The SAE Framework — one‑page overview: legacy team maze vs the Sovereign Conductor, the 4 Pillars, and the Digital Org Chart](sae-framework-overview.png)
+![The SAE Framework Big Picture — the shift, the Conductor and three AI personas, the operating loop, the four pillars, and the First Principles foundation](assets/sae-big-picture.svg)
 
-*The whole framework on one page — original sketch. Legacy team friction collapses into a single Sovereign Conductor orchestrating Visualizer, Engineer, and Guardian; the bottleneck shifts from **alignment** to **clarity**, and delivery from **months** to **days**.*
+*The whole framework on one page. (This started as a [hand-drawn sketch](sae-framework-overview.png) — the origin artifact is still here.)*
 
 ---
 

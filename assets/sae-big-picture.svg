@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1000" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+  <rect x="0.5" y="0.5" width="1279" height="999" rx="20" fill="#ffffff" stroke="#e2e8f0"/>
+
+  <!-- HEADER -->
+  <text x="48" y="56" fill="#0f172a" font-size="28" font-weight="800">The SAE Framework — Big Picture</text>
+  <text x="48" y="84" fill="#64748b" font-size="15">The operating system for the team-of-one in the agentic era. When code is ~free, the constraint is clarity.</text>
+  <g><rect x="1040" y="34" width="192" height="40" rx="20" fill="#ecfdf5" stroke="#6ee7b7"/><text x="1136" y="59" fill="#059669" font-size="12.5" font-weight="800" text-anchor="middle">HONEST BY CONSTRUCTION</text></g>
+
+  <!-- BAND A: THE SHIFT -->
+  <rect x="40" y="100" width="1200" height="86" rx="13" fill="#f8fafc" stroke="#e8edf3"/>
+  <text x="60" y="125" fill="#94a3b8" font-size="11.5" font-weight="800" letter-spacing="1.5">THE SHIFT</text>
+  <rect x="60" y="134" width="340" height="40" rx="10" fill="#fef2f2" stroke="#fecaca"/>
+  <text x="230" y="159" fill="#b91c1c" font-size="14" font-weight="700" text-anchor="middle">12 layers · O(N²) · months</text>
+  <text x="424" y="159" fill="#94a3b8" font-size="18">→</text>
+  <rect x="452" y="134" width="336" height="40" rx="10" fill="#fffbeb" stroke="#fde68a"/>
+  <text x="620" y="159" fill="#b45309" font-size="14" font-weight="700" text-anchor="middle">bottleneck = human clarity</text>
+  <text x="812" y="159" fill="#94a3b8" font-size="18">→</text>
+  <rect x="840" y="134" width="340" height="40" rx="10" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <text x="1010" y="159" fill="#047857" font-size="14" font-weight="700" text-anchor="middle">one spec-centric loop · O(1)</text>
+
+  <!-- BAND B: WHO YOU CONDUCT -->
+  <rect x="40" y="200" width="1200" height="266" rx="13" fill="#f8fafc" stroke="#e8edf3"/>
+  <text x="60" y="225" fill="#94a3b8" font-size="11.5" font-weight="800" letter-spacing="1.5">WHO YOU CONDUCT — THE DIGITAL ORG CHART</text>
+  <!-- conductor -->
+  <rect x="465" y="238" width="350" height="58" rx="12" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+  <text x="640" y="263" fill="#0f172a" font-size="17" font-weight="800" text-anchor="middle">The Conductor — You</text>
+  <text x="640" y="283" fill="#475569" font-size="11.5" text-anchor="middle">architecture · edge cases · final calls</text>
+  <path d="M640 296 V312 M270 312 H1010 M270 312 V330 M640 312 V330 M1010 312 V330" stroke="#cbd5e1" stroke-width="2" fill="none"/>
+  <!-- personas -->
+  <rect x="100" y="330" width="340" height="116" rx="12" fill="#f0f9ff" stroke="#bae6fd"/>
+  <text x="120" y="360" fill="#0284c7" font-size="11" font-weight="800" letter-spacing="1">GENERATIVE UI</text>
+  <text x="120" y="386" fill="#0f172a" font-size="17" font-weight="800">The Visualizer</text>
+  <text x="120" y="412" fill="#475569" font-size="13">Product intent → clean,</text>
+  <text x="120" y="430" fill="#475569" font-size="13">semantic components.</text>
+  <rect x="470" y="330" width="340" height="116" rx="12" fill="#eef2ff" stroke="#c7d2fe"/>
+  <text x="490" y="360" fill="#4f46e5" font-size="11" font-weight="800" letter-spacing="1">CORE IDE ENGINE</text>
+  <text x="490" y="386" fill="#0f172a" font-size="17" font-weight="800">The Engineer</text>
+  <text x="490" y="412" fill="#475569" font-size="13">Repo-aware generation</text>
+  <text x="490" y="430" fill="#475569" font-size="13">straight from the spec.</text>
+  <rect x="840" y="330" width="340" height="116" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="860" y="360" fill="#059669" font-size="11" font-weight="800" letter-spacing="1">AUTONOMOUS QA · THE MOAT</text>
+  <text x="860" y="386" fill="#0f172a" font-size="17" font-weight="800">The Guardian</text>
+  <text x="860" y="412" fill="#475569" font-size="13">Fresh context. Its job is to</text>
+  <text x="860" y="430" fill="#475569" font-size="13"><tspan font-weight="800" fill="#059669">refute</tspan>, never to approve.</text>
+
+  <!-- BAND C: THE OPERATING LOOP -->
+  <rect x="40" y="480" width="1200" height="116" rx="13" fill="#f8fafc" stroke="#e8edf3"/>
+  <text x="60" y="505" fill="#94a3b8" font-size="11.5" font-weight="800" letter-spacing="1.5">HOW IT RUNS — THE OPERATING LOOP (every change re-enters at Spec)</text>
+  <g font-size="12.5" font-weight="700" text-anchor="middle">
+    <!-- 10 chips -->
+    <g><rect x="60" y="524" width="106" height="50" rx="9" fill="#fff" stroke="#c7d2fe"/><text x="113" y="548" fill="#6366f1" font-size="10" font-weight="800">0</text><text x="113" y="565" fill="#1e293b">Frame</text></g>
+    <g><rect x="176" y="524" width="106" height="50" rx="9" fill="#e0e7ff" stroke="#6366f1" stroke-width="2"/><text x="229" y="548" fill="#6366f1" font-size="10" font-weight="800">1</text><text x="229" y="565" fill="#0f172a">Spec</text></g>
+    <g><rect x="292" y="524" width="106" height="50" rx="9" fill="#fff" stroke="#c7d2fe"/><text x="345" y="548" fill="#6366f1" font-size="10" font-weight="800">2</text><text x="345" y="565" fill="#1e293b">Prime</text></g>
+    <g><rect x="408" y="524" width="106" height="50" rx="9" fill="#f0f9ff" stroke="#bae6fd"/><text x="461" y="548" fill="#0284c7" font-size="10" font-weight="800">3</text><text x="461" y="565" fill="#1e293b">Generate</text></g>
+    <g><rect x="524" y="524" width="106" height="50" rx="9" fill="#fff" stroke="#c7d2fe"/><text x="577" y="548" fill="#6366f1" font-size="10" font-weight="800">4</text><text x="577" y="565" fill="#1e293b">Review</text></g>
+    <g><rect x="640" y="524" width="106" height="50" rx="9" fill="#ecfdf5" stroke="#6ee7b7"/><text x="693" y="548" fill="#059669" font-size="10" font-weight="800">5</text><text x="693" y="565" fill="#1e293b">Guard</text></g>
+    <g><rect x="756" y="524" width="106" height="50" rx="9" fill="#fff" stroke="#c7d2fe"/><text x="809" y="548" fill="#6366f1" font-size="10" font-weight="800">6</text><text x="809" y="565" fill="#1e293b">Reconcile</text></g>
+    <g><rect x="872" y="524" width="106" height="50" rx="9" fill="#ecfdf5" stroke="#34d399" stroke-width="2"/><text x="925" y="548" fill="#059669" font-size="10" font-weight="800">7</text><text x="925" y="565" fill="#0f172a">Ship</text></g>
+    <g><rect x="988" y="524" width="106" height="50" rx="9" fill="#fffbeb" stroke="#fde68a"/><text x="1041" y="548" fill="#d97706" font-size="10" font-weight="800">8</text><text x="1041" y="565" fill="#1e293b">Observe</text></g>
+    <g><rect x="1104" y="524" width="106" height="50" rx="9" fill="#fff" stroke="#c7d2fe"/><text x="1157" y="548" fill="#6366f1" font-size="10" font-weight="800">9</text><text x="1157" y="565" fill="#1e293b">Maintain</text></g>
+  </g>
+
+  <!-- BAND D: FOUR PILLARS -->
+  <rect x="40" y="610" width="1200" height="120" rx="13" fill="#f8fafc" stroke="#e8edf3"/>
+  <text x="60" y="635" fill="#94a3b8" font-size="11.5" font-weight="800" letter-spacing="1.5">WHAT HOLDS IT UP — THE FOUR PILLARS</text>
+  <g>
+    <rect x="60" y="648" width="278" height="68" rx="10" fill="#fff" stroke="#e2e8f0"/><text x="76" y="673" fill="#6366f1" font-size="11" font-weight="800">01</text><text x="76" y="692" fill="#0f172a" font-size="13.5" font-weight="700">Architect-Engineer Collapse</text><text x="76" y="708" fill="#64748b" font-size="11.5">vision + execution in one mind</text>
+    <rect x="350" y="648" width="278" height="68" rx="10" fill="#fff" stroke="#e2e8f0"/><text x="366" y="673" fill="#6366f1" font-size="11" font-weight="800">02</text><text x="366" y="692" fill="#0f172a" font-size="13.5" font-weight="700">Single-Shot Vertical Slice</text><text x="366" y="708" fill="#64748b" font-size="11.5">schema→API→state→UI, one cycle</text>
+    <rect x="640" y="648" width="278" height="68" rx="10" fill="#fff" stroke="#e2e8f0"/><text x="656" y="673" fill="#6366f1" font-size="11" font-weight="800">03</text><text x="656" y="692" fill="#0f172a" font-size="13.5" font-weight="700">Spec-Driven Development</text><text x="656" y="708" fill="#64748b" font-size="11.5">the spec is the source of truth</text>
+    <rect x="930" y="648" width="280" height="68" rx="10" fill="#fff" stroke="#e2e8f0"/><text x="946" y="673" fill="#6366f1" font-size="11" font-weight="800">04</text><text x="946" y="692" fill="#0f172a" font-size="13.5" font-weight="700">High-Context Modular Design</text><text x="946" y="708" fill="#64748b" font-size="11.5">isolated, AI-readable contexts</text>
+  </g>
+
+  <!-- BAND E: FIRST PRINCIPLES FOUNDATION -->
+  <rect x="40" y="744" width="1200" height="150" rx="13" fill="#eef2ff" stroke="#c7d2fe"/>
+  <text x="60" y="769" fill="#4f46e5" font-size="11.5" font-weight="800" letter-spacing="1.5">THE FOUNDATION — FIRST PRINCIPLES (everything above derives from these)</text>
+  <g font-size="12">
+    <g><rect x="60" y="782" width="222" height="44" rx="9" fill="#fff" stroke="#c7d2fe"/><text x="74" y="803" fill="#6366f1" font-size="11" font-weight="800">P1</text><text x="74" y="819" fill="#1e293b" font-weight="600">Clarity is the constraint</text></g>
+    <g><rect x="294" y="782" width="222" height="44" rx="9" fill="#fff" stroke="#c7d2fe"/><text x="308" y="803" fill="#6366f1" font-size="11" font-weight="800">P2</text><text x="308" y="819" fill="#1e293b" font-weight="600">The spec is truth</text></g>
+    <g><rect x="528" y="782" width="246" height="44" rx="9" fill="#fff" stroke="#c7d2fe"/><text x="542" y="803" fill="#6366f1" font-size="11" font-weight="800">P3</text><text x="542" y="819" fill="#1e293b" font-weight="600">The writer never self-judges</text></g>
+    <g><rect x="786" y="782" width="200" height="44" rx="9" fill="#fff" stroke="#c7d2fe"/><text x="800" y="803" fill="#6366f1" font-size="11" font-weight="800">P4</text><text x="800" y="819" fill="#1e293b" font-weight="600">Isolate contexts</text></g>
+    <g><rect x="998" y="782" width="212" height="44" rx="9" fill="#fff" stroke="#c7d2fe"/><text x="1012" y="803" fill="#6366f1" font-size="11" font-weight="800">P5</text><text x="1012" y="819" fill="#1e293b" font-weight="600">Gate the irreversible</text></g>
+    <g><rect x="60" y="836" width="222" height="44" rx="9" fill="#fff" stroke="#c7d2fe"/><text x="74" y="857" fill="#6366f1" font-size="11" font-weight="800">P6</text><text x="74" y="873" fill="#1e293b" font-weight="600">You own the output</text></g>
+    <g><rect x="294" y="836" width="222" height="44" rx="9" fill="#fff" stroke="#c7d2fe"/><text x="308" y="857" fill="#6366f1" font-size="11" font-weight="800">P7</text><text x="308" y="873" fill="#1e293b" font-weight="600">Honest by construction</text></g>
+    <text x="548" y="864" fill="#4f46e5" font-size="13" font-weight="700">Unit of work = Context Entropy (1–13) · measured spec-drift is the decay canary.</text>
+  </g>
+
+  <text x="640" y="930" fill="#94a3b8" font-size="13" text-anchor="middle">Collapse the hand-off, not the headcount — coordination drops O(N²)→O(1); accountability stays, concentrated on one human.</text>
+</svg>

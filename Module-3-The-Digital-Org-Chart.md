@@ -4,6 +4,10 @@
 
 An SAE does not manage people — they **conduct computational personas**. The operator sits at the apex of a digital org chart, routing context across specialized AI sub‑agents.
 
+![The Digital Org Chart: the Conductor (you) at the top, with the Visualizer, Engineer, and Guardian below; the cardinal rule is that the context that wrote the code must never be the sole context that judges it](assets/digital-org-chart.svg)
+
+<details><summary>Text version</summary>
+
 ```
                   ┌──────────────────────────────┐
                   │   Human SAE Conductor (You)  │
@@ -16,6 +20,8 @@ An SAE does not manage people — they **conduct computational personas**. The o
 │ (Generative UI) │     │ (Core IDE Engine)│     │ (Autonomous QA) │
 └─────────────────┘     └──────────────────┘     └─────────────────┘
 ```
+
+</details>
 
 ---
 

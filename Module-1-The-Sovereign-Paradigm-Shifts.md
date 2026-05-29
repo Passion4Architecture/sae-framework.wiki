@@ -34,6 +34,8 @@ In the legacy paradigm, output was constrained by typing speed, engineering capa
 
 In the AI era, code generation has a **marginal cost approaching zero**. The bottleneck has moved:
 
+![The bottleneck shift: the legacy era was scarce in engineering hours (winning move: hire more engineers); the AI-native era is scarce in human clarity (winning move: sharpen the spec and verify adversarially)](assets/bottleneck-shift.svg)
+
 | Era | Scarce resource | Winning move |
 |---|---|---|
 | Legacy | Engineering hours / syntax fluency | Hire more engineers |

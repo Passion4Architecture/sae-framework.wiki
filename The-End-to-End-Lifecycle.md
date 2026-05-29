@@ -8,6 +8,10 @@
 
 ## The loop at a glance
 
+![The Operating Loop: phases 0–7 (Frame, Spec, Prime, Generate, Review, Guard, Reconcile, Ship) flowing left to right, then Observe and Maintain feeding a spec amendment back to Spec; two gates that never relax — reconcile the spec, and a human gate on the irreversible](assets/operating-loop.svg)
+
+<details><summary>Text version of the loop</summary>
+
 ```
    ┌──────────────────────────────────────────────────────────────────────┐
    │                                                                        │
@@ -19,6 +23,8 @@
    │                                                                        ▲
    └────────────────────────── telemetry / incidents ──────────────────────┘
 ```
+
+</details>
 
 The loop is **spec‑centric**: every change — feature, fix, or refactor — re‑enters at **Spec**, never at the code. That single discipline keeps the source of truth authoritative (see [SDD in Module 2](Module-2-Core-Pillars-of-SAE-Architecture)).
 
