@@ -45,6 +45,14 @@ The SAE Framework provides the operational philosophy, architecture principles, 
 
 ---
 
+### 📱 Get the app — scan to install
+
+<p align="center"><img src="assets/sae-app-qr-card.svg" width="300" alt="Scan to install the SAE Framework mobile app"></p>
+
+Point your phone camera at the code to open the **[SAE Framework app](https://passion4architecture.github.io/sae-framework/app/)** — the full playbook, the interactive **SAE Test**, and a glanceable cheat sheet, **installable and fully offline**. (Or just [open it in your browser](https://passion4architecture.github.io/sae-framework/app/).)
+
+---
+
 ### Map of the playbook
 
 - **Start here** — [Framework at a Glance](Framework-at-a-Glance) (the whole framework on one page)
