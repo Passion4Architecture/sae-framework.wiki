@@ -10,7 +10,7 @@
 
 **Visualizer** — The generative‑UI persona. Turns product intent into semantic component code.
 
-**Engineer** — The repo‑aware code‑generation persona (e.g. Cursor, Claude Code). Reads specs and `.cursorrules`, writes the codebase.
+**Engineer** — The repo‑aware code‑generation persona (e.g. Cursor, Claude Code). Reads specs and the guardrails file (`.cursorrules` or `CLAUDE.md`), writes the codebase. See [Agent Setup & Configuration](Agent-Setup-and-Configuration).
 
 **Guardian** — The autonomous‑QA persona whose job is to *break* what the Engineer builds, in a fresh/independent context. The framework's built‑in check against hallucinated correctness.
 

@@ -44,7 +44,7 @@ The persona focused on UI design, component structure, design tokens, and intera
 
 ## 3.3 The Engineer (AI‑native IDE engine)
 
-The core codebase engine with direct repository access (e.g. Cursor, Claude Code, terminal orchestration agents). It reads the system‑wide `.cursorrules`, parses repo files, handles migrations, and writes application logic.
+The core codebase engine with direct repository access (e.g. Cursor, Claude Code, terminal orchestration agents). It reads the system‑wide guardrails file (`.cursorrules` or `CLAUDE.md`), parses repo files, handles migrations, and writes application logic. In Claude Code the personas map to **subagents** — see [Agent Setup & Configuration](Agent-Setup-and-Configuration).
 
 ## 3.4 The Guardian (Autonomous QA)
 
